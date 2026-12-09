@@ -24,9 +24,14 @@ body::before {
   inset: 0;
   content: "";
   background: linear-gradient(rgba(246, 245, 239, .84), rgba(246, 245, 239, .91)),
-    url("https://a-z-animals.com/media/shiba-inu-1.jpg") center 38% / cover no-repeat;
+    var(--page-background, url("https://a-z-animals.com/media/shiba-inu-1.jpg")) center 38% / cover no-repeat;
   pointer-events: none;
 }
+body.history-page { --page-background: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxCoR47ZDjGRxosWiHciXBbOP67g37fLfBWDLQiks3Rw&s=10"); }
+body.facts-page { --page-background: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkXMufdpFRpPtB2d7WRxxzCBCU196tCmN7onQVRH4wpw&s=10"); }
+body.personality-page { --page-background: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvjNl25uHVv5AiWzycU2iXsVJQnCJR-9uWEotyk4fcVw&s=10"); }
+body.care-page { --page-background: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsoftwY5M-Nk7ckv2su5MweKXB17dTvzfkrWcfHYql2g&s=10"); }
+body.credits-page::before { background: rgba(246, 245, 239, .91); }
 a { color: inherit; }
 .site-header {
   position: sticky;
