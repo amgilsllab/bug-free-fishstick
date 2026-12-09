@@ -4,83 +4,125 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f5ef">
-  <meta name="description" content="A practical beginner's guide to Shiba Inu exercise, food, training, grooming, and everyday health.">
-  <title>Care Guide — Shiba Inu Field Notes</title>
+  <meta name="description" content="A practical beginner's guide to Shiba Inu exercise, food, training, grooming, and everyday health." data-i18n-content="meta.care">
+  <title data-i18n="page.careTitle">Care Guide — Shiba Inu Field Notes</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="guide.css">
+  <link rel="stylesheet" href="settings.css">
+  <script src="settings.js" defer></script>
 </head>
 <body class="care-page">
   <header class="site-header">
     <a class="wordmark" href="index.html">Shiba <span>／</span> Field Notes</a>
-    <nav class="site-nav" aria-label="Guide pages">
-      <a href="history-family.html">History/Family</a>
-      <a href="facts-build.html">Facts and Build</a>
-      <a href="personality-behavior.html">Personality + Behavior</a>
-      <a href="care-guide.html" aria-current="page">Care Guide</a>
-      <a href="credits.html">Credits</a>
+    <nav class="site-nav" aria-label="Guide pages" data-i18n-aria="nav.label">
+      <a href="history-family.html" data-i18n="nav.history">History/Family</a>
+      <a href="facts-build.html" data-i18n="nav.facts">Facts and Build</a>
+      <a href="personality-behavior.html" data-i18n="nav.personality">Personality + Behavior</a>
+      <a href="care-guide.html" aria-current="page" data-i18n="nav.care">Care Guide</a>
+      <a href="credits.html" data-i18n="nav.credits">Credits</a>
     </nav>
+    <div class="settings-control">
+      <button class="settings-button" type="button" aria-label="Settings" aria-expanded="false" aria-controls="settings-panel" data-i18n-aria="settings.open">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Z"/>
+          <path d="m19.4 15 .1.1a1.8 1.8 0 1 1-2.5 2.5l-.1-.1a1.8 1.8 0 0 0-3 .9v.2a1.8 1.8 0 1 1-3.6 0v-.2a1.8 1.8 0 0 0-3-.9l-.1.1a1.8 1.8 0 1 1-2.5-2.5l.1-.1a1.8 1.8 0 0 0-.9-3H3.7a1.8 1.8 0 1 1 0-3.6h.2a1.8 1.8 0 0 0 .9-3l-.1-.1a1.8 1.8 0 1 1 2.5-2.5l.1.1a1.8 1.8 0 0 0 3-.9v-.2a1.8 1.8 0 1 1 3.6 0v.2a1.8 1.8 0 0 0 3 .9l.1-.1a1.8 1.8 0 1 1 2.5 2.5l-.1.1a1.8 1.8 0 0 0 .9 3h.2a1.8 1.8 0 1 1 0 3.6h-.2a1.8 1.8 0 0 0-.9 3Z"/>
+        </svg>
+      </button>
+      <section class="settings-panel" id="settings-panel" aria-labelledby="settings-title" hidden>
+        <h2 id="settings-title" data-i18n="settings.title">Settings</h2>
+        <div class="settings-field">
+          <label for="font-size" data-i18n="settings.fontSize">Font size</label>
+          <div class="settings-range-row">
+            <input id="font-size" type="range" min="85" max="130" step="5" value="100">
+            <output id="font-size-value" for="font-size">100%</output>
+          </div>
+        </div>
+        <div class="settings-field">
+          <label for="theme-choice" data-i18n="settings.theme">Coat-color theme</label>
+          <select id="theme-choice">
+            <option value="classic" data-i18n="theme.classic">Natural</option>
+            <option value="red" data-i18n="theme.red">Red</option>
+            <option value="black-tan" data-i18n="theme.blackTan">Black &amp; tan</option>
+            <option value="sesame" data-i18n="theme.sesame">Sesame</option>
+            <option value="cream" data-i18n="theme.cream">Cream</option>
+          </select>
+        </div>
+        <div class="settings-field">
+          <label for="language-choice" data-i18n="settings.language">Language</label>
+          <select id="language-choice">
+            <option value="en">English</option>
+            <option value="ja">日本語</option>
+            <option value="es">Español</option>
+            <option value="ar">العربية</option>
+            <option value="pt">Português</option>
+            <option value="hi">हिन्दी</option>
+            <option value="ru">Русский</option>
+          </select>
+        </div>
+      </section>
+    </div>
   </header>
   <main>
     <header class="page-heading">
-      <p class="eyebrow">A small field guide · Everyday life</p>
-      <h1>Living well with a Shiba</h1>
-      <p class="page-intro">Shibas are clever, energetic, and independent. A steady routine, kind training, and regular care make it easier for a first-time owner and their dog to feel at home together.</p>
+      <p class="eyebrow" data-i18n="care.eyebrow">A small field guide · Everyday life</p>
+      <h1 data-i18n="care.title">Living well with a Shiba</h1>
+      <p class="page-intro" data-i18n="care.intro">Shibas are clever, energetic, and independent. A steady routine, kind training, and regular care make it easier for a first-time owner and their dog to feel at home together.</p>
     </header>
     <section class="content-section" aria-labelledby="exercise-title">
       <div>
-        <p class="section-kicker">01 / Move &amp; explore</p>
-        <h2 id="exercise-title">Walks and potty breaks</h2>
+        <p class="section-kicker" data-i18n="care.exerciseKicker">01 / Move &amp; explore</p>
+        <h2 id="exercise-title" data-i18n="care.exerciseTitle">Walks and potty breaks</h2>
       </div>
       <div class="section-body">
-        <p>Most healthy adult Shibas do well with about 45–60 minutes of activity a day, often split into two or more walks. Let them sniff and explore safely, and add indoor games or puzzle toys for mental exercise. Each dog is different; build up gradually and adjust for age, health, weather, and energy.</p>
-        <p>Plan regular toilet trips too: first thing in the morning, after meals, naps, and play, and before bed. Puppies need to go much more often and may need a trip every couple of hours while learning. Take them to the same spot and reward them calmly when they go outside.</p>
+        <p data-i18n="care.exercise1">Most healthy adult Shibas do well with about 45–60 minutes of activity a day, often split into two or more walks. Let them sniff and explore safely, and add indoor games or puzzle toys for mental exercise. Each dog is different; build up gradually and adjust for age, health, weather, and energy.</p>
+        <p data-i18n="care.exercise2">Plan regular toilet trips too: first thing in the morning, after meals, naps, and play, and before bed. Puppies need to go much more often and may need a trip every couple of hours while learning. Take them to the same spot and reward them calmly when they go outside.</p>
         <div class="detail-grid">
-          <div class="detail"><h3>Keep outings secure</h3><p>Use a leash outside enclosed areas. Many Shibas have a strong chase instinct and unreliable recall, so do not rely on an off-leash call near roads or wildlife.</p></div>
-          <div class="detail"><h3>Watch the conditions</h3><p>In hot weather, walk during cooler hours, bring water, and shorten outings if your dog seems uncomfortable. Ask your vet how much exercise is right for a puppy or a dog with health concerns.</p></div>
+          <div class="detail"><h3 data-i18n="care.secureTitle">Keep outings secure</h3><p data-i18n="care.secureCopy">Use a leash outside enclosed areas. Many Shibas have a strong chase instinct and unreliable recall, so do not rely on an off-leash call near roads or wildlife.</p></div>
+          <div class="detail"><h3 data-i18n="care.conditionsTitle">Watch the conditions</h3><p data-i18n="care.conditionsCopy">In hot weather, walk during cooler hours, bring water, and shorten outings if your dog seems uncomfortable. Ask your vet how much exercise is right for a puppy or a dog with health concerns.</p></div>
         </div>
       </div>
     </section>
     <section class="content-section" aria-labelledby="food-title">
       <div>
-        <p class="section-kicker">02 / Eat &amp; drink</p>
-        <h2 id="food-title">Food that fits</h2>
+        <p class="section-kicker" data-i18n="care.foodKicker">02 / Eat &amp; drink</p>
+        <h2 id="food-title" data-i18n="care.foodTitle">Food that fits</h2>
       </div>
       <div class="section-body">
-        <p>Feed a complete and balanced dog food made for your Shiba’s life stage—puppy, adult, or senior. Most of their diet should come from this food, not table scraps. Follow the package guide as a starting point, measure portions, and adjust with your veterinarian to keep a healthy body weight. Keep fresh water available all day.</p>
-        <p>Introduce food changes gradually over several days. Treats are useful for training, but keep them small and limit extras so they do not replace balanced meals. Avoid toxic foods such as chocolate, grapes and raisins, onions and garlic, and anything containing xylitol; if your dog eats something unsafe, contact a veterinarian or animal poison service promptly.</p>
+        <p data-i18n="care.food1">Feed a complete and balanced dog food made for your Shiba’s life stage—puppy, adult, or senior. Most of their diet should come from this food, not table scraps. Follow the package guide as a starting point, measure portions, and adjust with your veterinarian to keep a healthy body weight. Keep fresh water available all day.</p>
+        <p data-i18n="care.food2">Introduce food changes gradually over several days. Treats are useful for training, but keep them small and limit extras so they do not replace balanced meals. Avoid toxic foods such as chocolate, grapes and raisins, onions and garlic, and anything containing xylitol; if your dog eats something unsafe, contact a veterinarian or animal poison service promptly.</p>
       </div>
     </section>
     <section class="content-section" aria-labelledby="training-title">
       <div>
-        <p class="section-kicker">03 / Learn together</p>
-        <h2 id="training-title">Tricks and good habits</h2>
+        <p class="section-kicker" data-i18n="care.trainingKicker">03 / Learn together</p>
+        <h2 id="training-title" data-i18n="care.trainingTitle">Tricks and good habits</h2>
       </div>
       <div class="section-body">
-        <p>Shibas learn best when training feels worthwhile. Use rewards such as tiny treats, praise, or a favorite toy. Keep sessions short—just a few minutes—and practice in a quiet place before adding distractions. Be patient and consistent; never punish or frighten a dog for getting something wrong.</p>
+        <p data-i18n="care.training1">Shibas learn best when training feels worthwhile. Use rewards such as tiny treats, praise, or a favorite toy. Keep sessions short—just a few minutes—and practice in a quiet place before adding distractions. Be patient and consistent; never punish or frighten a dog for getting something wrong.</p>
         <div class="detail-grid">
-          <div class="detail"><h3>Teach one step at a time</h3><p>For “sit,” hold a treat near your dog’s nose and slowly move it up and back. When their bottom touches the floor, say “yes,” give the treat, then add the word “sit” as they begin to understand.</p></div>
-          <div class="detail"><h3>Build everyday skills</h3><p>Practice their name, coming when called, walking on a loose leash, settling on a mat, and gentle handling. Make recall rewarding, but keep your Shiba leashed or in a secure fenced area.</p></div>
+          <div class="detail"><h3 data-i18n="care.stepsTitle">Teach one step at a time</h3><p data-i18n="care.stepsCopy">For “sit,” hold a treat near your dog’s nose and slowly move it up and back. When their bottom touches the floor, say “yes,” give the treat, then add the word “sit” as they begin to understand.</p></div>
+          <div class="detail"><h3 data-i18n="care.skillsTitle">Build everyday skills</h3><p data-i18n="care.skillsCopy">Practice their name, coming when called, walking on a loose leash, settling on a mat, and gentle handling. Make recall rewarding, but keep your Shiba leashed or in a secure fenced area.</p></div>
         </div>
       </div>
     </section>
     <section class="content-section" aria-labelledby="grooming-title">
       <div>
-        <p class="section-kicker">04 / Clean &amp; comfortable</p>
-        <h2 id="grooming-title">Coat, bath, and basics</h2>
+        <p class="section-kicker" data-i18n="care.groomingKicker">04 / Clean &amp; comfortable</p>
+        <h2 id="grooming-title" data-i18n="care.groomingTitle">Coat, bath, and basics</h2>
       </div>
       <div class="section-body">
-        <p>Brush the double coat about once a week to lift loose hair; during heavy seasonal shedding, brushing more often helps. Give a bath when your dog is dirty or starts to smell, usually only every few months. Use lukewarm water and dog shampoo, rinse well, and dry thoroughly. Frequent baths can dry the skin, and shaving the double coat is generally not needed.</p>
+        <p data-i18n="care.grooming1">Brush the double coat about once a week to lift loose hair; during heavy seasonal shedding, brushing more often helps. Give a bath when your dog is dirty or starts to smell, usually only every few months. Use lukewarm water and dog shampoo, rinse well, and dry thoroughly. Frequent baths can dry the skin, and shaving the double coat is generally not needed.</p>
         <div class="detail-grid">
-          <div class="detail"><h3>Make grooming gentle</h3><p>Introduce the brush, bath, nail clippers, and handling gradually, rewarding calm moments. Check ears for dirt or redness and clean only with a dog-safe product if needed.</p></div>
-          <div class="detail"><h3>Teeth and nails</h3><p>Brush teeth regularly with dog toothpaste. Trim nails when they get long enough to touch the floor or click while walking; ask a groomer or vet to show you if you are unsure.</p></div>
-          <div class="detail"><h3>Preventive health</h3><p>Arrange routine veterinary checkups, vaccinations, and parasite prevention. Keep identification and microchip details up to date, and ask your vet about any change in appetite, behavior, or health.</p></div>
-          <div class="detail"><h3>Give them a safe home</h3><p>Provide a quiet resting place, chew-safe toys, and supervised introductions to people and other animals. Secure doors and fences—Shibas can be quick to investigate an open escape route.</p></div>
+          <div class="detail"><h3 data-i18n="care.groomingGentleTitle">Make grooming gentle</h3><p data-i18n="care.groomingGentleCopy">Introduce the brush, bath, nail clippers, and handling gradually, rewarding calm moments. Check ears for dirt or redness and clean only with a dog-safe product if needed.</p></div>
+          <div class="detail"><h3 data-i18n="care.teethTitle">Teeth and nails</h3><p data-i18n="care.teethCopy">Brush teeth regularly with dog toothpaste. Trim nails when they get long enough to touch the floor or click while walking; ask a groomer or vet to show you if you are unsure.</p></div>
+          <div class="detail"><h3 data-i18n="care.healthTitle">Preventive health</h3><p data-i18n="care.healthCopy">Arrange routine veterinary checkups, vaccinations, and parasite prevention. Keep identification and microchip details up to date, and ask your vet about any change in appetite, behavior, or health.</p></div>
+          <div class="detail"><h3 data-i18n="care.homeTitle">Give them a safe home</h3><p data-i18n="care.homeCopy">Provide a quiet resting place, chew-safe toys, and supervised introductions to people and other animals. Secure doors and fences—Shibas can be quick to investigate an open escape route.</p></div>
         </div>
       </div>
     </section>
   </main>
-  <footer><span>A small field guide to the Shiba Inu.</span><a href="index.html">Back to the introduction ↑</a></footer>
+  <footer><span data-i18n="footer.tagline">A small field guide to the Shiba Inu.</span><a href="index.html" data-i18n="footer.intro">Back to the introduction ↑</a></footer>
 </body>
 </html>

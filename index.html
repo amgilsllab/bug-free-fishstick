@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f5ef">
-  <meta name="description" content="A concise Shiba Inu field guide covering history, breed facts, behavior, and everyday care.">
-  <title>Shiba Inu — A Small Field Guide</title>
+  <meta name="description" content="A concise Shiba Inu field guide covering history, breed facts, behavior, and everyday care." data-i18n-content="meta.home">
+  <title data-i18n="page.homeTitle">Shiba Inu — A Small Field Guide</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
@@ -73,6 +73,7 @@
       transition: color .2s, border-color .2s;
     }
     .site-nav a:hover, .site-nav a[aria-current="location"] { color: var(--ink); border-color: var(--moss); }
+    .site-header { position: sticky; }
     main { width: min(100% - 2.5rem, 1040px); margin: 0 auto; }
     .hero {
       display: grid;
@@ -160,62 +161,142 @@
       footer { flex-direction: column; }
     }
   </style>
+  <link rel="stylesheet" href="settings.css">
+  <script src="settings.js" defer></script>
 </head>
 <body>
   <header class="site-header">
     <a class="wordmark" href="#home">Shiba <span>／</span> Field Notes</a>
-    <nav class="site-nav" aria-label="Guide pages">
-      <a href="history-family.html">History/Family</a>
-      <a href="facts-build.html">Facts and Build</a>
-      <a href="personality-behavior.html">Personality + Behavior</a>
-      <a href="care-guide.html">Care Guide</a>
-      <a href="credits.html">Credits</a>
+    <nav class="site-nav" aria-label="Guide pages" data-i18n-aria="nav.label">
+      <a href="history-family.html" data-i18n="nav.history">History/Family</a>
+      <a href="facts-build.html" data-i18n="nav.facts">Facts and Build</a>
+      <a href="personality-behavior.html" data-i18n="nav.personality">Personality + Behavior</a>
+      <a href="care-guide.html" data-i18n="nav.care">Care Guide</a>
+      <a href="credits.html" data-i18n="nav.credits">Credits</a>
     </nav>
+    <div class="settings-control">
+      <button class="settings-button" type="button" aria-label="Settings" aria-expanded="false" aria-controls="settings-panel" data-i18n-aria="settings.open">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Z"/>
+          <path d="m19.4 15 .1.1a1.8 1.8 0 1 1-2.5 2.5l-.1-.1a1.8 1.8 0 0 0-3 .9v.2a1.8 1.8 0 1 1-3.6 0v-.2a1.8 1.8 0 0 0-3-.9l-.1.1a1.8 1.8 0 1 1-2.5-2.5l.1-.1a1.8 1.8 0 0 0-.9-3H3.7a1.8 1.8 0 1 1 0-3.6h.2a1.8 1.8 0 0 0 .9-3l-.1-.1a1.8 1.8 0 1 1 2.5-2.5l.1.1a1.8 1.8 0 0 0 3-.9v-.2a1.8 1.8 0 1 1 3.6 0v.2a1.8 1.8 0 0 0 3 .9l.1-.1a1.8 1.8 0 1 1 2.5 2.5l-.1.1a1.8 1.8 0 0 0 .9 3h.2a1.8 1.8 0 1 1 0 3.6h-.2a1.8 1.8 0 0 0-.9 3Z"/>
+        </svg>
+      </button>
+      <section class="settings-panel" id="settings-panel" aria-labelledby="settings-title" hidden>
+        <h2 id="settings-title" data-i18n="settings.title">Settings</h2>
+        <div class="settings-field">
+          <label for="font-size" data-i18n="settings.fontSize">Font size</label>
+          <div class="settings-range-row">
+            <input id="font-size" type="range" min="85" max="130" step="5" value="100">
+            <output id="font-size-value" for="font-size">100%</output>
+          </div>
+        </div>
+        <div class="settings-field">
+          <label for="theme-choice" data-i18n="settings.theme">Coat-color theme</label>
+          <select id="theme-choice">
+            <option value="classic" data-i18n="theme.classic">Natural</option>
+            <option value="red" data-i18n="theme.red">Red</option>
+            <option value="black-tan" data-i18n="theme.blackTan">Black &amp; tan</option>
+            <option value="sesame" data-i18n="theme.sesame">Sesame</option>
+            <option value="cream" data-i18n="theme.cream">Cream</option>
+          </select>
+        </div>
+        <div class="settings-field">
+          <label for="language-choice" data-i18n="settings.language">Language</label>
+          <select id="language-choice">
+            <option value="en">English</option>
+            <option value="ja">日本語</option>
+            <option value="es">Español</option>
+            <option value="ar">العربية</option>
+            <option value="pt">Português</option>
+            <option value="hi">हिन्दी</option>
+            <option value="ru">Русский</option>
+          </select>
+        </div>
+      </section>
+    </div>
   </header>
 
   <main>
     <section class="hero" id="home" aria-labelledby="page-title">
       <div>
-        <p class="eyebrow">A small field guide · Japan</p>
-        <h1 id="page-title">The Shiba Inu,<br><em>in good company.</em></h1>
-        <p class="hero-copy">A bright-eyed original: ancient in spirit, compact in stature, and very much their own person.</p>
+        <p class="eyebrow" data-i18n="home.eyebrow">A small field guide · Japan</p>
+        <h1 id="page-title"><span data-i18n="home.title">The Shiba Inu,</span><br><em data-i18n="home.titleEm">in good company.</em></h1>
+        <p class="hero-copy" data-i18n="home.heroCopy">A bright-eyed original: ancient in spirit, compact in stature, and very much their own person.</p>
       </div>
-      <div class="hero-note"><strong>柴犬 · Shiba Inu</strong>Japan’s smallest native spitz breed</div>
+      <div class="hero-note"><strong data-i18n="home.heroNote">柴犬 · Shiba Inu</strong><span data-i18n="home.heroNoteCopy">Japan’s smallest native spitz breed</span></div>
+    </section>
+
+    <section class="summary-section" aria-labelledby="summary-title">
+      <h2 id="summary-title" data-i18n="home.summaryTitle">The guide at a glance</h2>
+      <p class="summary-intro" data-i18n="home.summaryIntro">A quick summary of each section, in reading order.</p>
+      <div class="summary-table-wrap">
+        <table class="summary-table">
+          <thead>
+            <tr>
+              <th scope="col" data-i18n="table.section">Section</th>
+              <th scope="col" data-i18n="table.summary">Summary</th>
+              <th scope="col" data-i18n="table.link">Read</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row" data-i18n="nav.history">History/Family</th>
+              <td data-i18n="home.tableHistory">Japanese origins, breed preservation, native relatives, and life as a companion.</td>
+              <td><a href="history-family.html" data-i18n="table.open">Open section →</a></td>
+            </tr>
+            <tr>
+              <th scope="row" data-i18n="nav.facts">Facts and Build</th>
+              <td data-i18n="home.tableFacts">Memorable breed facts, physical features, coat colors, and markings.</td>
+              <td><a href="facts-build.html" data-i18n="table.open">Open section →</a></td>
+            </tr>
+            <tr>
+              <th scope="row" data-i18n="nav.personality">Personality + Behavior</th>
+              <td data-i18n="home.tablePersonality">The Shiba temperament, independence, companionship, and everyday behavior.</td>
+              <td><a href="personality-behavior.html" data-i18n="table.open">Open section →</a></td>
+            </tr>
+            <tr>
+              <th scope="row" data-i18n="home.everydayCare">Everyday Care</th>
+              <td data-i18n="home.tableCare">Practical basics for exercise, meals, training, grooming, and health.</td>
+              <td><a href="care-guide.html" data-i18n="table.open">Open section →</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
     </section>
 
     <section class="overview" aria-labelledby="overview-title">
       <div class="overview-heading">
-        <h2 id="overview-title">A quick introduction</h2>
-        <p>Three short reads, from mountain trails to curled tails.</p>
+        <h2 id="overview-title" data-i18n="home.overviewTitle">A quick introduction</h2>
+        <p data-i18n="home.overviewIntro">Four short reads, from mountain trails to curled tails.</p>
       </div>
       <div class="overview-grid">
         <article class="overview-item">
-          <h3>History/Family</h3>
-          <p>Trace the Shiba Inu’s Japanese roots, its near-disappearance, and the work that brought the breed back. Meet its native Japanese spitz relatives and its role as a companion.</p>
-          <a href="history-family.html">Explore history and family →</a>
+          <h3 data-i18n="nav.history">History/Family</h3>
+          <p data-i18n="home.historyCard">Trace the Shiba Inu’s Japanese roots, its near-disappearance, and the work that brought the breed back. Meet its native Japanese spitz relatives and its role as a companion.</p>
+          <a href="history-family.html" data-i18n="home.historyLink">Explore history and family →</a>
         </article>
         <article class="overview-item">
-          <h3>Facts and Build</h3>
-          <p>Find memorable Shiba facts, then look closer at the breed’s body, coat, colors, and distinctive markings.</p>
-          <a href="facts-build.html">Explore facts and build →</a>
+          <h3 data-i18n="nav.facts">Facts and Build</h3>
+          <p data-i18n="home.factsCard">Find memorable Shiba facts, then look closer at the breed’s body, coat, colors, and distinctive markings.</p>
+          <a href="facts-build.html" data-i18n="home.factsLink">Explore facts and build →</a>
         </article>
         <article class="overview-item">
-          <h3>Personality + Behavior</h3>
-          <p>Get to know the alert, independent Shiba temperament, their affectionate side, and the routines that help them thrive.</p>
-          <a href="personality-behavior.html">Explore personality and behavior →</a>
+          <h3 data-i18n="nav.personality">Personality + Behavior</h3>
+          <p data-i18n="home.personalityCard">Get to know the alert, independent Shiba temperament, their affectionate side, and the routines that help them thrive.</p>
+          <a href="personality-behavior.html" data-i18n="home.personalityLink">Explore personality and behavior →</a>
         </article>
         <article class="overview-item">
-          <h3>Everyday Care</h3>
-          <p>Learn about walks and potty breaks, food, positive training, grooming, and the basics of keeping a Shiba healthy.</p>
-          <a href="care-guide.html">Explore the care guide →</a>
+          <h3 data-i18n="home.everydayCare">Everyday Care</h3>
+          <p data-i18n="home.careCard">Learn about walks and potty breaks, food, positive training, grooming, and the basics of keeping a Shiba healthy.</p>
+          <a href="care-guide.html" data-i18n="home.careLink">Explore the care guide →</a>
         </article>
       </div>
     </section>
   </main>
 
   <footer>
-    <span>A small field guide to the Shiba Inu.</span>
-    <a href="#home">Back to the beginning ↑</a>
+    <span data-i18n="footer.tagline">A small field guide to the Shiba Inu.</span>
+    <a href="#home" data-i18n="footer.home">Back to the beginning ↑</a>
   </footer>
 
 </body>

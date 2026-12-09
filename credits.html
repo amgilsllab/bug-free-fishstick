@@ -4,46 +4,88 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f5ef">
-  <meta name="description" content="Image sources for the Shiba Inu Field Notes pages.">
-  <title>Credits — Shiba Inu Field Notes</title>
+  <meta name="description" content="Image sources for the Shiba Inu Field Notes pages." data-i18n-content="meta.credits">
+  <title data-i18n="page.creditsTitle">Credits — Shiba Inu Field Notes</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="guide.css">
+  <link rel="stylesheet" href="settings.css">
+  <script src="settings.js" defer></script>
 </head>
 <body class="credits-page">
   <header class="site-header">
     <a class="wordmark" href="index.html">Shiba <span>／</span> Field Notes</a>
-    <nav class="site-nav" aria-label="Guide pages">
-      <a href="history-family.html">History/Family</a>
-      <a href="facts-build.html">Facts and Build</a>
-      <a href="personality-behavior.html">Personality + Behavior</a>
-      <a href="care-guide.html">Care Guide</a>
-      <a href="credits.html" aria-current="page">Credits</a>
+    <nav class="site-nav" aria-label="Guide pages" data-i18n-aria="nav.label">
+      <a href="history-family.html" data-i18n="nav.history">History/Family</a>
+      <a href="facts-build.html" data-i18n="nav.facts">Facts and Build</a>
+      <a href="personality-behavior.html" data-i18n="nav.personality">Personality + Behavior</a>
+      <a href="care-guide.html" data-i18n="nav.care">Care Guide</a>
+      <a href="credits.html" aria-current="page" data-i18n="nav.credits">Credits</a>
     </nav>
+    <div class="settings-control">
+      <button class="settings-button" type="button" aria-label="Settings" aria-expanded="false" aria-controls="settings-panel" data-i18n-aria="settings.open">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Z"/>
+          <path d="m19.4 15 .1.1a1.8 1.8 0 1 1-2.5 2.5l-.1-.1a1.8 1.8 0 0 0-3 .9v.2a1.8 1.8 0 1 1-3.6 0v-.2a1.8 1.8 0 0 0-3-.9l-.1.1a1.8 1.8 0 1 1-2.5-2.5l.1-.1a1.8 1.8 0 0 0-.9-3H3.7a1.8 1.8 0 1 1 0-3.6h.2a1.8 1.8 0 0 0 .9-3l-.1-.1a1.8 1.8 0 1 1 2.5-2.5l.1.1a1.8 1.8 0 0 0 3-.9v-.2a1.8 1.8 0 1 1 3.6 0v.2a1.8 1.8 0 0 0 3 .9l.1-.1a1.8 1.8 0 1 1 2.5 2.5l-.1.1a1.8 1.8 0 0 0 .9 3h.2a1.8 1.8 0 1 1 0 3.6h-.2a1.8 1.8 0 0 0-.9 3Z"/>
+        </svg>
+      </button>
+      <section class="settings-panel" id="settings-panel" aria-labelledby="settings-title" hidden>
+        <h2 id="settings-title" data-i18n="settings.title">Settings</h2>
+        <div class="settings-field">
+          <label for="font-size" data-i18n="settings.fontSize">Font size</label>
+          <div class="settings-range-row">
+            <input id="font-size" type="range" min="85" max="130" step="5" value="100">
+            <output id="font-size-value" for="font-size">100%</output>
+          </div>
+        </div>
+        <div class="settings-field">
+          <label for="theme-choice" data-i18n="settings.theme">Coat-color theme</label>
+          <select id="theme-choice">
+            <option value="classic" data-i18n="theme.classic">Natural</option>
+            <option value="red" data-i18n="theme.red">Red</option>
+            <option value="black-tan" data-i18n="theme.blackTan">Black &amp; tan</option>
+            <option value="sesame" data-i18n="theme.sesame">Sesame</option>
+            <option value="cream" data-i18n="theme.cream">Cream</option>
+          </select>
+        </div>
+        <div class="settings-field">
+          <label for="language-choice" data-i18n="settings.language">Language</label>
+          <select id="language-choice">
+            <option value="en">English</option>
+            <option value="ja">日本語</option>
+            <option value="es">Español</option>
+            <option value="ar">العربية</option>
+            <option value="pt">Português</option>
+            <option value="hi">हिन्दी</option>
+            <option value="ru">Русский</option>
+          </select>
+        </div>
+      </section>
+    </div>
   </header>
   <main>
     <header class="page-heading">
-      <p class="eyebrow">A small field guide · Sources</p>
-      <h1>Image Credits</h1>
-      <p class="page-intro">The background image sources for each page, listed in page order.</p>
+      <p class="eyebrow" data-i18n="credits.eyebrow">A small field guide · Sources</p>
+      <h1 data-i18n="credits.title">Image Credits</h1>
+      <p class="page-intro" data-i18n="credits.intro">The background image sources for each page, listed in page order.</p>
     </header>
     <section class="content-section" aria-labelledby="credits-title">
       <div>
-        <p class="section-kicker">01 / Image sources</p>
-        <h2 id="credits-title">Images by page</h2>
+        <p class="section-kicker" data-i18n="credits.kicker">01 / Image sources</p>
+        <h2 id="credits-title" data-i18n="credits.sectionTitle">Images by page</h2>
       </div>
       <div class="section-body">
         <ul class="fact-list">
-          <li><strong>Home:</strong> <a href="https://a-z-animals.com/animals/shiba-inu/">A-Z Animals — Shiba Inu</a></li>
-          <li><strong>History/Family:</strong> <a href="https://clinicalaveterinaria.it/en/shiba-inu-the-small-japanese-dog-with-the-curly-tail/">Clinica La Veterinaria — Shiba Inu, the small Japanese dog with the curly tail</a></li>
-          <li><strong>Facts and Build:</strong> <a href="https://timeout.com/tokyo/things-to-do/things-you-didnt-know-about-shiba-inu-japans-native-dog-breed">Time Out Tokyo — Things you didn't know about Shiba Inu</a></li>
-          <li><strong>Personality + Behavior:</strong> <a href="https://people.com/pets/shiba-inu-dog-makes-funny-faces-photos/">People — Shiba Inu dog makes funny faces</a></li>
-          <li><strong>Everyday Care:</strong> <a href="https://showsightmagazine.com/dog-breeds/shiba-inu/?tab=articles&amp;page=2">ShowSight Magazine — Shiba Inu articles</a></li>
+          <li><strong data-i18n="credits.home">Home:</strong> <a href="https://a-z-animals.com/animals/shiba-inu/" data-i18n="credits.sourceHome">A-Z Animals — Shiba Inu</a></li>
+          <li><strong data-i18n="nav.history">History/Family:</strong> <a href="https://clinicalaveterinaria.it/en/shiba-inu-the-small-japanese-dog-with-the-curly-tail/" data-i18n="credits.sourceHistory">Clinica La Veterinaria — Shiba Inu, the small Japanese dog with the curly tail</a></li>
+          <li><strong data-i18n="nav.facts">Facts and Build:</strong> <a href="https://timeout.com/tokyo/things-to-do/things-you-didnt-know-about-shiba-inu-japans-native-dog-breed" data-i18n="credits.sourceFacts">Time Out Tokyo — Things you didn't know about Shiba Inu</a></li>
+          <li><strong data-i18n="nav.personality">Personality + Behavior:</strong> <a href="https://people.com/pets/shiba-inu-dog-makes-funny-faces-photos/" data-i18n="credits.sourcePersonality">People — Shiba Inu dog makes funny faces</a></li>
+          <li><strong data-i18n="home.everydayCare">Everyday Care:</strong> <a href="https://showsightmagazine.com/dog-breeds/shiba-inu/?tab=articles&amp;page=2" data-i18n="credits.sourceCare">ShowSight Magazine — Shiba Inu articles</a></li>
         </ul>
       </div>
     </section>
   </main>
-  <footer><span>A small field guide to the Shiba Inu.</span><a href="index.html">Back to the introduction ↑</a></footer>
+  <footer><span data-i18n="footer.tagline">A small field guide to the Shiba Inu.</span><a href="index.html" data-i18n="footer.intro">Back to the introduction ↑</a></footer>
 </body>
 </html>

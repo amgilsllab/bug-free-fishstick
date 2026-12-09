@@ -4,51 +4,93 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f5ef">
-  <meta name="description" content="Explore Shiba Inu history, Japanese roots, native breed family, and life as a companion.">
-  <title>History/Family — Shiba Inu Field Notes</title>
+  <meta name="description" content="Explore Shiba Inu history, Japanese roots, native breed family, and life as a companion." data-i18n-content="meta.history">
+  <title data-i18n="page.historyTitle">History/Family — Shiba Inu Field Notes</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="guide.css">
+  <link rel="stylesheet" href="settings.css">
+  <script src="settings.js" defer></script>
 </head>
 <body class="history-page">
   <header class="site-header">
     <a class="wordmark" href="index.html">Shiba <span>／</span> Field Notes</a>
-    <nav class="site-nav" aria-label="Guide pages">
-      <a href="history-family.html" aria-current="page">History/Family</a>
-      <a href="facts-build.html">Facts and Build</a>
-      <a href="personality-behavior.html">Personality + Behavior</a>
-      <a href="care-guide.html">Care Guide</a>
-      <a href="credits.html">Credits</a>
+    <nav class="site-nav" aria-label="Guide pages" data-i18n-aria="nav.label">
+      <a href="history-family.html" aria-current="page" data-i18n="nav.history">History/Family</a>
+      <a href="facts-build.html" data-i18n="nav.facts">Facts and Build</a>
+      <a href="personality-behavior.html" data-i18n="nav.personality">Personality + Behavior</a>
+      <a href="care-guide.html" data-i18n="nav.care">Care Guide</a>
+      <a href="credits.html" data-i18n="nav.credits">Credits</a>
     </nav>
+    <div class="settings-control">
+      <button class="settings-button" type="button" aria-label="Settings" aria-expanded="false" aria-controls="settings-panel" data-i18n-aria="settings.open">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Z"/>
+          <path d="m19.4 15 .1.1a1.8 1.8 0 1 1-2.5 2.5l-.1-.1a1.8 1.8 0 0 0-3 .9v.2a1.8 1.8 0 1 1-3.6 0v-.2a1.8 1.8 0 0 0-3-.9l-.1.1a1.8 1.8 0 1 1-2.5-2.5l.1-.1a1.8 1.8 0 0 0-.9-3H3.7a1.8 1.8 0 1 1 0-3.6h.2a1.8 1.8 0 0 0 .9-3l-.1-.1a1.8 1.8 0 1 1 2.5-2.5l.1.1a1.8 1.8 0 0 0 3-.9v-.2a1.8 1.8 0 1 1 3.6 0v.2a1.8 1.8 0 0 0 3 .9l.1-.1a1.8 1.8 0 1 1 2.5 2.5l-.1.1a1.8 1.8 0 0 0 .9 3h.2a1.8 1.8 0 1 1 0 3.6h-.2a1.8 1.8 0 0 0-.9 3Z"/>
+        </svg>
+      </button>
+      <section class="settings-panel" id="settings-panel" aria-labelledby="settings-title" hidden>
+        <h2 id="settings-title" data-i18n="settings.title">Settings</h2>
+        <div class="settings-field">
+          <label for="font-size" data-i18n="settings.fontSize">Font size</label>
+          <div class="settings-range-row">
+            <input id="font-size" type="range" min="85" max="130" step="5" value="100">
+            <output id="font-size-value" for="font-size">100%</output>
+          </div>
+        </div>
+        <div class="settings-field">
+          <label for="theme-choice" data-i18n="settings.theme">Coat-color theme</label>
+          <select id="theme-choice">
+            <option value="classic" data-i18n="theme.classic">Natural</option>
+            <option value="red" data-i18n="theme.red">Red</option>
+            <option value="black-tan" data-i18n="theme.blackTan">Black &amp; tan</option>
+            <option value="sesame" data-i18n="theme.sesame">Sesame</option>
+            <option value="cream" data-i18n="theme.cream">Cream</option>
+          </select>
+        </div>
+        <div class="settings-field">
+          <label for="language-choice" data-i18n="settings.language">Language</label>
+          <select id="language-choice">
+            <option value="en">English</option>
+            <option value="ja">日本語</option>
+            <option value="es">Español</option>
+            <option value="ar">العربية</option>
+            <option value="pt">Português</option>
+            <option value="hi">हिन्दी</option>
+            <option value="ru">Русский</option>
+          </select>
+        </div>
+      </section>
+    </div>
   </header>
   <main>
     <header class="page-heading">
-      <p class="eyebrow">A small field guide · Japan</p>
-      <h1>History/Family</h1>
-      <p class="page-intro">From ancient hunting grounds to modern homes, the Shiba Inu has always been a distinctly Japanese original.</p>
+      <p class="eyebrow" data-i18n="guide.eyebrow">A small field guide · Japan</p>
+      <h1 data-i18n="history.title">History/Family</h1>
+      <p class="page-intro" data-i18n="history.intro">From ancient hunting grounds to modern homes, the Shiba Inu has always been a distinctly Japanese original.</p>
     </header>
     <section class="content-section" aria-labelledby="history-title">
       <div>
-        <p class="section-kicker">01 / Origins</p>
-        <h2 id="history-title">A long trail home</h2>
+        <p class="section-kicker" data-i18n="history.originsKicker">01 / Origins</p>
+        <h2 id="history-title" data-i18n="history.originsTitle">A long trail home</h2>
       </div>
       <div class="section-body">
-        <p>Shiba-like dogs have lived in Japan for thousands of years. Bred to flush birds and small game from dense brush in mountainous regions, they were valued for agility, sharp senses, and sure-footedness.</p>
-        <p>As imported dogs became popular in the late 19th and early 20th centuries, crossbreeding put the native Shiba types at risk. Enthusiasts organized to preserve them; after wartime hardship and distemper outbreaks brought numbers dangerously low, careful breeding helped rebuild the population. The Shiba was designated a Natural Monument of Japan in 1936.</p>
+        <p data-i18n="history.origins1">Shiba-like dogs have lived in Japan for thousands of years. Bred to flush birds and small game from dense brush in mountainous regions, they were valued for agility, sharp senses, and sure-footedness.</p>
+        <p data-i18n="history.origins2">As imported dogs became popular in the late 19th and early 20th centuries, crossbreeding put the native Shiba types at risk. Enthusiasts organized to preserve them; after wartime hardship and distemper outbreaks brought numbers dangerously low, careful breeding helped rebuild the population. The Shiba was designated a Natural Monument of Japan in 1936.</p>
       </div>
     </section>
     <section class="content-section" aria-labelledby="family-title">
       <div>
-        <p class="section-kicker">02 / Kinship</p>
-        <h2 id="family-title">Part of the family</h2>
+        <p class="section-kicker" data-i18n="history.kinshipKicker">02 / Kinship</p>
+        <h2 id="family-title" data-i18n="history.kinshipTitle">Part of the family</h2>
       </div>
       <div class="section-body">
-        <p>The Shiba Inu is one of six native Japanese spitz breeds, alongside the larger Akita, Hokkaido, Kai, Kishu, and Shikoku. “Inu” means dog in Japanese; “Shiba” is often translated as brushwood, though its precise origin is debated.</p>
-        <p>Today, Shibas can be devoted household companions. Their history as self-directed hunters still shows: they tend to bond closely with their people while keeping a thoughtful, independent streak. Early socialization and kind, consistent training help them thrive in family life.</p>
+        <p data-i18n="history.kinship1">The Shiba Inu is one of six native Japanese spitz breeds, alongside the larger Akita, Hokkaido, Kai, Kishu, and Shikoku. “Inu” means dog in Japanese; “Shiba” is often translated as brushwood, though its precise origin is debated.</p>
+        <p data-i18n="history.kinship2">Today, Shibas can be devoted household companions. Their history as self-directed hunters still shows: they tend to bond closely with their people while keeping a thoughtful, independent streak. Early socialization and kind, consistent training help them thrive in family life.</p>
       </div>
     </section>
   </main>
-  <footer><span>A small field guide to the Shiba Inu.</span><a href="index.html">Back to the introduction ↑</a></footer>
+  <footer><span data-i18n="footer.tagline">A small field guide to the Shiba Inu.</span><a href="index.html" data-i18n="footer.intro">Back to the introduction ↑</a></footer>
 </body>
 </html>

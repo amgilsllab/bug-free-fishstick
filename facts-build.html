@@ -4,61 +4,103 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f5ef">
-  <meta name="description" content="Shiba Inu facts, coat colors, body features, and physical build.">
-  <title>Facts and Build — Shiba Inu Field Notes</title>
+  <meta name="description" content="Shiba Inu facts, coat colors, body features, and physical build." data-i18n-content="meta.facts">
+  <title data-i18n="page.factsTitle">Facts and Build — Shiba Inu Field Notes</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="guide.css">
+  <link rel="stylesheet" href="settings.css">
+  <script src="settings.js" defer></script>
 </head>
 <body class="facts-page">
   <header class="site-header">
     <a class="wordmark" href="index.html">Shiba <span>／</span> Field Notes</a>
-    <nav class="site-nav" aria-label="Guide pages">
-      <a href="history-family.html">History/Family</a>
-      <a href="facts-build.html" aria-current="page">Facts and Build</a>
-      <a href="personality-behavior.html">Personality + Behavior</a>
-      <a href="care-guide.html">Care Guide</a>
-      <a href="credits.html">Credits</a>
+    <nav class="site-nav" aria-label="Guide pages" data-i18n-aria="nav.label">
+      <a href="history-family.html" data-i18n="nav.history">History/Family</a>
+      <a href="facts-build.html" aria-current="page" data-i18n="nav.facts">Facts and Build</a>
+      <a href="personality-behavior.html" data-i18n="nav.personality">Personality + Behavior</a>
+      <a href="care-guide.html" data-i18n="nav.care">Care Guide</a>
+      <a href="credits.html" data-i18n="nav.credits">Credits</a>
     </nav>
+    <div class="settings-control">
+      <button class="settings-button" type="button" aria-label="Settings" aria-expanded="false" aria-controls="settings-panel" data-i18n-aria="settings.open">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Z"/>
+          <path d="m19.4 15 .1.1a1.8 1.8 0 1 1-2.5 2.5l-.1-.1a1.8 1.8 0 0 0-3 .9v.2a1.8 1.8 0 1 1-3.6 0v-.2a1.8 1.8 0 0 0-3-.9l-.1.1a1.8 1.8 0 1 1-2.5-2.5l.1-.1a1.8 1.8 0 0 0-.9-3H3.7a1.8 1.8 0 1 1 0-3.6h.2a1.8 1.8 0 0 0 .9-3l-.1-.1a1.8 1.8 0 1 1 2.5-2.5l.1.1a1.8 1.8 0 0 0 3-.9v-.2a1.8 1.8 0 1 1 3.6 0v.2a1.8 1.8 0 0 0 3 .9l.1-.1a1.8 1.8 0 1 1 2.5 2.5l-.1.1a1.8 1.8 0 0 0 .9 3h.2a1.8 1.8 0 1 1 0 3.6h-.2a1.8 1.8 0 0 0-.9 3Z"/>
+        </svg>
+      </button>
+      <section class="settings-panel" id="settings-panel" aria-labelledby="settings-title" hidden>
+        <h2 id="settings-title" data-i18n="settings.title">Settings</h2>
+        <div class="settings-field">
+          <label for="font-size" data-i18n="settings.fontSize">Font size</label>
+          <div class="settings-range-row">
+            <input id="font-size" type="range" min="85" max="130" step="5" value="100">
+            <output id="font-size-value" for="font-size">100%</output>
+          </div>
+        </div>
+        <div class="settings-field">
+          <label for="theme-choice" data-i18n="settings.theme">Coat-color theme</label>
+          <select id="theme-choice">
+            <option value="classic" data-i18n="theme.classic">Natural</option>
+            <option value="red" data-i18n="theme.red">Red</option>
+            <option value="black-tan" data-i18n="theme.blackTan">Black &amp; tan</option>
+            <option value="sesame" data-i18n="theme.sesame">Sesame</option>
+            <option value="cream" data-i18n="theme.cream">Cream</option>
+          </select>
+        </div>
+        <div class="settings-field">
+          <label for="language-choice" data-i18n="settings.language">Language</label>
+          <select id="language-choice">
+            <option value="en">English</option>
+            <option value="ja">日本語</option>
+            <option value="es">Español</option>
+            <option value="ar">العربية</option>
+            <option value="pt">Português</option>
+            <option value="hi">हिन्दी</option>
+            <option value="ru">Русский</option>
+          </select>
+        </div>
+      </section>
+    </div>
   </header>
   <main>
     <header class="page-heading">
-      <p class="eyebrow">A small field guide · Japan</p>
-      <h1>Facts and Build</h1>
-      <p class="page-intro">Small in stature and full of character, a Shiba is easy to recognize once you know what to look for.</p>
+      <p class="eyebrow" data-i18n="guide.eyebrow">A small field guide · Japan</p>
+      <h1 data-i18n="nav.facts">Facts and Build</h1>
+      <p class="page-intro" data-i18n="facts.intro">Small in stature and full of character, a Shiba is easy to recognize once you know what to look for.</p>
     </header>
     <section class="content-section" aria-labelledby="facts-title">
       <div>
-        <p class="section-kicker">01 / Little surprises</p>
-        <h2 id="facts-title">Facts &amp; fun</h2>
+        <p class="section-kicker" data-i18n="facts.surprisesKicker">01 / Little surprises</p>
+        <h2 id="facts-title" data-i18n="facts.surprisesTitle">Facts &amp; fun</h2>
       </div>
       <div class="section-body">
-        <p>Shibas are compact, but their history and character are anything but small. Here are a few memorable details.</p>
+        <p data-i18n="facts.surprisesCopy">Shibas are compact, but their history and character are anything but small. Here are a few memorable details.</p>
         <ul class="fact-list">
-          <li><strong>One of a kind:</strong> “Shiba Inu” is often affectionately shortened to “Shiba” or “Shibe.”</li>
-          <li><strong>Expressive voice:</strong> Some Shibas make a high-pitched “Shiba scream” when especially excited or unhappy.</li>
-          <li><strong>Seasonal shedder:</strong> That plush double coat can “blow” heavily, often twice a year.</li>
-          <li><strong>Curious name:</strong> “Shiba” may refer to brushwood, or possibly to the breed’s small size; the origin is uncertain.</li>
+          <li><strong data-i18n="facts.fact1Label">One of a kind:</strong> <span data-i18n="facts.fact1">“Shiba Inu” is often affectionately shortened to “Shiba” or “Shibe.”</span></li>
+          <li><strong data-i18n="facts.fact2Label">Expressive voice:</strong> <span data-i18n="facts.fact2">Some Shibas make a high-pitched “Shiba scream” when especially excited or unhappy.</span></li>
+          <li><strong data-i18n="facts.fact3Label">Seasonal shedder:</strong> <span data-i18n="facts.fact3">That plush double coat can “blow” heavily, often twice a year.</span></li>
+          <li><strong data-i18n="facts.fact4Label">Curious name:</strong> <span data-i18n="facts.fact4">“Shiba” may refer to brushwood, or possibly to the breed’s small size; the origin is uncertain.</span></li>
         </ul>
       </div>
     </section>
     <section class="content-section" aria-labelledby="build-title">
       <div>
-        <p class="section-kicker">02 / Field marks</p>
-        <h2 id="build-title">Made to move</h2>
+        <p class="section-kicker" data-i18n="facts.buildKicker">02 / Field marks</p>
+        <h2 id="build-title" data-i18n="facts.buildTitle">Made to move</h2>
       </div>
       <div class="section-body">
-        <p>A Shiba is a small-to-medium, sturdy dog with a foxlike expression, upright triangular ears, dark almond-shaped eyes, and a high-set tail that curls over the back. The body is well proportioned and athletic, built for quick, nimble movement rather than bulk.</p>
+        <p data-i18n="facts.buildCopy">A Shiba is a small-to-medium, sturdy dog with a foxlike expression, upright triangular ears, dark almond-shaped eyes, and a high-set tail that curls over the back. The body is well proportioned and athletic, built for quick, nimble movement rather than bulk.</p>
         <div class="detail-grid">
-          <div class="detail"><h3>Coat &amp; texture</h3><p>The coat is a plush double layer: a straight, firm outer coat over a soft, dense undercoat. The tail hair is slightly longer and fuller.</p></div>
-          <div class="detail"><h3>Recognized colors</h3><p>Common colors are red, black and tan, and sesame. Sesame describes a blend of red hairs with black-tipped hairs; cream also occurs but is not accepted in some breed standards.</p></div>
-          <div class="detail"><h3>Urajiro markings</h3><p>Typical pale cream or white markings appear on the cheeks, underside of the jaw and neck, chest, belly, and inner legs. This pattern is called urajiro.</p></div>
-          <div class="detail"><h3>Size &amp; balance</h3><p>Usually around 34–42 cm (13.5–16.5 in) at the shoulder, Shibas look compact and balanced, with a confident, buoyant gait.</p></div>
+          <div class="detail"><h3 data-i18n="facts.coatTitle">Coat &amp; texture</h3><p data-i18n="facts.coatCopy">The coat is a plush double layer: a straight, firm outer coat over a soft, dense undercoat. The tail hair is slightly longer and fuller.</p></div>
+          <div class="detail"><h3 data-i18n="facts.colorsTitle">Recognized colors</h3><p data-i18n="facts.colorsCopy">Common colors are red, black and tan, and sesame. Sesame describes a blend of red hairs with black-tipped hairs; cream also occurs but is not accepted in some breed standards.</p></div>
+          <div class="detail"><h3 data-i18n="facts.urajiroTitle">Urajiro markings</h3><p data-i18n="facts.urajiroCopy">Typical pale cream or white markings appear on the cheeks, underside of the jaw and neck, chest, belly, and inner legs. This pattern is called urajiro.</p></div>
+          <div class="detail"><h3 data-i18n="facts.sizeTitle">Size &amp; balance</h3><p data-i18n="facts.sizeCopy">Usually around 34–42 cm (13.5–16.5 in) at the shoulder, Shibas look compact and balanced, with a confident, buoyant gait.</p></div>
         </div>
       </div>
     </section>
   </main>
-  <footer><span>A small field guide to the Shiba Inu.</span><a href="index.html">Back to the introduction ↑</a></footer>
+  <footer><span data-i18n="footer.tagline">A small field guide to the Shiba Inu.</span><a href="index.html" data-i18n="footer.intro">Back to the introduction ↑</a></footer>
 </body>
 </html>
